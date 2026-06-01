@@ -1,0 +1,12 @@
+{
+  "name": "chat-server",
+  "version": "1.0.0",
+  "description": "私密聊天中转站",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
